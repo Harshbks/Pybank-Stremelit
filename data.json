@@ -1,0 +1,23 @@
+[
+    {
+        "Name": "Ashutosh Ranjan",
+        "Age": 18,
+        "Gender": "Male",
+        "Email": "harshbks01@gmail.com",
+        "PIN": "1234",
+        "AccountNum.": "RJU9165187",
+        "Amount": 2690.0,
+        "Transactions": [
+            {
+                "type": "Opening Bonus",
+                "amount": 1000.0,
+                "timestamp": "2026-12-26 23:36:14"
+            },
+            {
+                "type": "Deposit",
+                "amount": 1690.0,
+                "timestamp": "2026-12-26 23:36:57"
+            }
+        ]
+    }
+]
