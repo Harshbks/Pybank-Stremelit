@@ -138,7 +138,7 @@ class Bank:
 st.set_page_config(page_title="PyBank Portal", page_icon="🏦", layout="centered")
 bank = Bank()
 
-st.title("🏦 PyBank Digital Portal")
+st.title("🏦 BKS Bank Digital Portal")
 st.caption("Simple, fast, and secure personal banking")
 
 menu = st.sidebar.radio(
