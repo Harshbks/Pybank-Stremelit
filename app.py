@@ -135,7 +135,7 @@ class Bank:
 
 # ---------------- STREAMLIT UI ---------------- #
 
-st.set_page_config(page_title="PyBank Portal", page_icon="🏦", layout="centered")
+st.set_page_config(page_title="BKS Bank Portal", page_icon="🏦", layout="centered")
 bank = Bank()
 
 st.title("🏦 BKS Bank Digital Portal")
